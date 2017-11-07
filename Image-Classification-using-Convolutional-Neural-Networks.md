@@ -7,7 +7,10 @@ With 80:20 split of data, We input the training data with 8000 images of both th
 Workflow:
 * Importing the Keras library (Keras is a high-level neural networks API, written in Python and capable of running on top of TensorFlow, CNTK, or Theano.) More advanced than the TensorFlow library
 
-* Applying the Step 1. Convolution on the set of images with the Feature Map
+* Step 1. Convolution: on the set of images with the Feature Map
 
-* Applying the Step 2. Max pooling (pooling by term means reducing the size of the feature maps from the convolution step and saving them as Pooled Feature maps). Max pooling takes the maximum of the number in the feature maps by traversing along the feature maps
+* Step 2. Max pooling: (pooling by term means reducing the size without losing the performance of the feature maps from the convolution step and saving them as Pooled Feature maps). Max pooling takes the maximum of the number in the feature maps by traversing along the feature maps. We call this as pooling layer. we are reducing the complexity by preserving the performance
+
+* Step 3. Flattening: 
+
 
